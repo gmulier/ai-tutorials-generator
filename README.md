@@ -37,8 +37,8 @@ Perfect for creating documentation from meetings, training sessions, technical d
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/gmulier/sightcall-technical-test.git
-   cd sightcall-technical-test
+   git clone https://github.com/gmulier/ai-tutorials-generator.git
+   cd ai-tutorials-generator
    ```
 
 2. **Configure environment**
