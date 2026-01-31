@@ -17,5 +17,5 @@ moviepy==2.2.1
 psycopg2-binary==2.9.10
 
 # Production server
-gunicorn==21.2.0
+gunicorn==22.0.0
 
