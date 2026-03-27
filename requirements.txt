@@ -5,7 +5,7 @@ django-environ==0.11.2
 django-cors-headers==4.1.0
 
 # Authentication
-social-auth-app-django==5.2.0
+social-auth-app-django==5.6.0
 
 # AI Integration
 openai>=1.86.0
